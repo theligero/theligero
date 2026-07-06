@@ -4,7 +4,8 @@ I build games and real-time systems. I’ve worked on team projects, shipped gam
 
 - 🧠 Interests: gameplay systems • engine architecture • low-level & real-time constraints
 - 🛠️ Tech: SDL2 • FMOD • PhysX • Ogre3D
-- 🎓 BSc in Video Game Development — UCM (Madrid)
+- 🔐 Master's Lifelong Learning Degree in Cybersecurity - UCM (Madrid)
+- 👾 BSc in Video Game Development — UCM (Madrid)
 
 ### Programming skills
 
