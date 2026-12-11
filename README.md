@@ -1,43 +1,98 @@
-# Game Dev Generalist (C++/Unity) | Engine & Low-Level Focus
+# Hi, I'm Ignacio 👋
 
-I build games and real-time systems. I’ve worked on team projects, shipped gameplay features, explored audio design, and I’m currently focused on low-level graphics/engine architecture for my Bachelor's Degree Final Project (TFG).
+### Game & Systems Programming | C++ | Graphics | Cybersecurity
 
-- 🧠 Interests: gameplay systems • engine architecture • low-level & real-time constraints
-- 🛠️ Tech: SDL2 • FMOD • PhysX • Ogre3D
-- 🔐 Master's Lifelong Learning Degree in Cybersecurity - UCM (Madrid)
-- 👾 BSc in Video Game Development — UCM (Madrid)
+I'm a developer based in Madrid, Spain, with a background in video game development and a growing interest in low-level programming, computer graphics and offensive security.
 
-### Programming skills
+What I enjoy most about technology is understanding how things work under the hood — from how a game engine renders a frame to how software interacts with hardware and exposes vulnerabilities.
 
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue) ![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white) ![Java](https://img.shields.io/badge/JAVA-008FC7?style=for-the-badge&logo=JAVA&logoColor=white)
+I'm particularly drawn to psychological horror, survival horror and stealth games, and how sound, atmosphere and gameplay can create immersive experiences.
+
+## 🔍 Areas of interest
+
+- **Game engines:** engine architecture, rendering pipelines and modular systems.
+- **Low-level programming:** C/C++, memory management and hardware interaction.
+- **Computer graphics:** DirectX 12, Vulkan, OpenGL and real-time rendering.
+- **Gameplay programming:** game mechanics, AI and interactive systems.
+- **Immersive experiences:** virtual reality, spatial audio and environmental storytelling.
+- **Cybersecurity:** ethical hacking, penetration testing and software vulnerabilities.
+
+## 🎓 Education
+
+- BSc in Video Game Development — Complutense University of Madrid (final year).
+- Master's Lifelong Learning Degree in Cybersecurity — Complutense University of Madrid (ongoing).
+
+## 🛠️ Languages & technologies
+
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+| Area | Technologies |
+|---|---|
+| Graphics | DirectX 12, Vulkan, OpenGL, Ogre3D |
+| Game development | Unity, SDL2, Phaser 3 |
+| Physics | PhysX, Bullet Physics |
+| Audio | FMOD Studio |
+| Artificial intelligence | Behaviour Trees, FSMs, Unity ML-Agents |
+| Development tools | Git, Visual Studio, CMake |
 
 ---
 
-## Featured
+## 📂 Selected projects
 
-### 🚩 Flagship: Engine / Graphics / Architecture
-- **TFG Graphics / Flux-based work (C++)** — low-level graphics/engine architecture (WIP)  
-  → https://github.com/TFG-2025-26/graphics  
-  *(Flux Engine is currently in a private university repo; I’m migrating/expanding related work through the TFG.)*
+### ⚙️ [Flux Engine — Graphics Architecture](https://github.com/TFG-2025-26/graphics)
 
-### 🧩 Simulation / Physics
-- **Simulación Física: “Tiro al pato”** — particles, rigid bodies, buoyancy, wind, forces  
-  → https://github.com/theligero/SimulacionFisicaVideojuegos
+**C++ · DirectX 12 · Vulkan · OpenGL · Ogre3D**
 
-### 🔊 Audio / Mood / Implementation
-- **SON_PF — Silent Hill–inspired audio scene (Unity + FMOD)** — ambience layering, event parametrization, runtime control  
-  → https://github.com/theligero/SON_PF
+My bachelor's thesis project, extending an existing modular game engine with a graphics abstraction layer and an experimental DirectX 12 backend.
 
-### 🎮 Team Projects (collaboration + shipping mindset)
-- **Project Versus (SDL2 / C++)** — platform fighter  
-  → https://github.com/ivo-hr/project-versus
+Explores rendering interfaces, GPU synchronization, scene representation, performance benchmarking and standalone graphics API experiments.
 
-- **Bot the Builder (Unity / C#)** — tower defense + bullet hell  
-  → https://github.com/Proyectos1-FDI-UCM/c2021-Grupo09
+### 🔊 [Silent Hill 2 — Interactive Audio Recreation](https://github.com/theligero/SON_PF)
+
+**Unity · C# · FMOD**
+
+An interactive audio scene inspired by Silent Hill 2 (2001), exploring environmental ambience, dynamic sound events, audio occlusion, surface-dependent footsteps and parameter-driven sound design.
+
+### ❗ [Metal Gear Solid — AI Experiment](https://github.com/theligero/IAV24-LigeroMartin)
+
+**Unity · C# · Behaviour Trees · State Machines**
+
+An experimental recreation of Metal Gear Solid gameplay, exploring autonomous character behaviour, enemy patrols, detection systems and different approaches to stealth gameplay.
+
+### 🧩 [Physics Simulation — Tiro al Pato](https://github.com/theligero/SimulacionFisicaVideojuegos)
+
+**C++ · PhysX**
+
+Interactive physics simulations involving particle systems, rigid bodies, forces, wind and buoyancy.
+
+### 🎮 [Project Versus](https://github.com/ivo-hr/project-versus)
+
+**C++ · SDL2**
+
+A team-developed 2D platform fighting game exploring gameplay programming and collaborative development.
+
+### 📱 [Cross-Platform Tower Defense](https://github.com/theligero/TowerDefense)
+
+**Java · Android · Desktop**
+
+A modular cross-platform engine separating shared gameplay logic from platform-specific graphics, input, audio and storage implementations.
 
 ---
 
-## What you’ll find in my repos
-- Clear READMEs + runnable builds when possible
-- Architecture notes (how systems are structured & why)
-- Projects that range from gameplay to audio to physics — with a strong engine/low-level center
+## 🚧 What I'd like to explore next
+
+- Revisiting game engine development from the ground up.
+- Deepening my understanding of modern graphics APIs and GPU programming.
+- Exploring OpenXR and virtual reality development.
+- Experimenting with psychological horror prototypes combining rendering, spatial audio and immersive gameplay.
+- Developing practical offensive security and low-level software security skills.
+
+---
+
+Always curious about how things are built, how they work and how they can be pushed beyond their original limits.
